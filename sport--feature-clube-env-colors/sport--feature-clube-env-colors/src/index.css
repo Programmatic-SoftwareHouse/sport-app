@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00338d;
+  --color-secondary: #da1a2e;
+  --color-tertiary: #002244;
+  --color-brand-black: #0a0a0a;
+  --color-brand-white: #ffffff;
+  --font-primary: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility font-secondary {
+  font-family: var(--font-secondary);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply min-h-screen bg-white text-[#0a0a0a];
+  }
+
+  body {
+    font-family: var(--font-primary);
+  }
+
+  small,
+  label,
+  caption,
+  th {
+    font-family: var(--font-secondary);
+  }
+}
